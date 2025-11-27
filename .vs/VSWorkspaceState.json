@@ -1,0 +1,12 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\FerreteriaSolution",
+    "\\FerreteriaSolution\\Ferreteria.Api",
+    "\\FerreteriaSolution\\Ferreteria.Core",
+    "\\FerreteriaSolution\\Ferreteria.Infrastructure",
+    "\\FerreteriaSolution\\Ferreteria.Web"
+  ],
+  "SelectedNode": "\\FerreteriaSolution\\Ferreteria.Api\\Program.cs",
+  "PreviewInSolutionExplorer": false
+}

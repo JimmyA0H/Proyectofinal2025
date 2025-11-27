@@ -1,0 +1,15 @@
+C:\Users\fenndy\Downloads\FerreteriaSolution\FerreteriaSolution\Ferreteria.Infrastructure\obj\Debug\net8.0\Ferreteria.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\fenndy\Downloads\FerreteriaSolution\FerreteriaSolution\Ferreteria.Infrastructure\obj\Debug\net8.0\Ferreteria.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fenndy\Downloads\FerreteriaSolution\FerreteriaSolution\Ferreteria.Infrastructure\obj\Debug\net8.0\Ferreteria.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\fenndy\Downloads\FerreteriaSolution\FerreteriaSolution\Ferreteria.Infrastructure\obj\Debug\net8.0\Ferreteria.Infrastructure.AssemblyInfo.cs
+C:\Users\fenndy\Downloads\FerreteriaSolution\FerreteriaSolution\Ferreteria.Infrastructure\obj\Debug\net8.0\Ferreteria.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\fenndy\Downloads\FerreteriaSolution\FerreteriaSolution\Ferreteria.Infrastructure\bin\Debug\net8.0\Ferreteria.Infrastructure.deps.json
+C:\Users\fenndy\Downloads\FerreteriaSolution\FerreteriaSolution\Ferreteria.Infrastructure\bin\Debug\net8.0\Ferreteria.Infrastructure.dll
+C:\Users\fenndy\Downloads\FerreteriaSolution\FerreteriaSolution\Ferreteria.Infrastructure\bin\Debug\net8.0\Ferreteria.Infrastructure.pdb
+C:\Users\fenndy\Downloads\FerreteriaSolution\FerreteriaSolution\Ferreteria.Infrastructure\bin\Debug\net8.0\Ferreteria.Core.dll
+C:\Users\fenndy\Downloads\FerreteriaSolution\FerreteriaSolution\Ferreteria.Infrastructure\bin\Debug\net8.0\Ferreteria.Core.pdb
+C:\Users\fenndy\Downloads\FerreteriaSolution\FerreteriaSolution\Ferreteria.Infrastructure\obj\Debug\net8.0\Ferreter.02D2961C.Up2Date
+C:\Users\fenndy\Downloads\FerreteriaSolution\FerreteriaSolution\Ferreteria.Infrastructure\obj\Debug\net8.0\Ferreteria.Infrastructure.dll
+C:\Users\fenndy\Downloads\FerreteriaSolution\FerreteriaSolution\Ferreteria.Infrastructure\obj\Debug\net8.0\refint\Ferreteria.Infrastructure.dll
+C:\Users\fenndy\Downloads\FerreteriaSolution\FerreteriaSolution\Ferreteria.Infrastructure\obj\Debug\net8.0\Ferreteria.Infrastructure.pdb
+C:\Users\fenndy\Downloads\FerreteriaSolution\FerreteriaSolution\Ferreteria.Infrastructure\obj\Debug\net8.0\ref\Ferreteria.Infrastructure.dll
